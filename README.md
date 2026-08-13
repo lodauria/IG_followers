@@ -23,14 +23,16 @@ The script looks for the most recent Instagram data export in your Google Drive,
 
 ## How to use the notebook
 
-1. [Open the notebook](https://colab.research.google.com/drive/1mnFV56b5FYjzA4GIV2Ka617Utwg0LQlv?usp=sharing) in Google Colab.
-2. Run all. It will ask you to authorize access to your Google Drive — this is required to read the export files, and only you can see your own data.
+1. [Open the notebook](https://colab.research.google.com/drive/1mnFV56b5FYjzA4GIV2Ka617Utwg0LQlv?usp=sharing) in Google Colab
+2. Run all. It will ask you to authorize access to your Google Drive — this is required to read the export files, and only you can see your own data
 3. The script automatically finds the newest `meta-*` export folder
-4. Check the printed results at the bottom of the output.
+4. Check the printed results at the bottom of the output
 
 ## Local usage (alternative)
 
-Create your Instagram data export with the option **Download on device**. After downloading the zip file from meta, run `Instagram_followers_local.py`.
+**Requirements:** Python installed on your machine
+
+Create your Instagram data export with the option **Download on device**. After downloading the zip file from meta, run `python Instagram_followers_local.py <path/to/zip>`
 
 ## Result
 
