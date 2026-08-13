@@ -9,6 +9,11 @@ The script looks for the most recent Instagram data export in your Google Drive,
 - People you follow who don't follow you back
 - People who follow you but you don't follow back
 
+If a second, older export folder is also found in your Google Drive, the script additionally compares it against the most recent one and reports what changed:
+
+- New and lost followers
+- New and lost following
+
 ## Setup (one-time)
 
 1. **Turn on the data export from Instagram.**
