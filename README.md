@@ -18,7 +18,7 @@ The script looks for the most recent Instagram data export in your Google Drive,
    - Set the frequency to **repeating export** (e.g. weekly) so you don't have to request it manually every time
    - Under **Customize information**, select **ONLY** **"Followers and following"** - In this way the export will be fast and light
    - Date range: **All time**
-- Format: **JSON**
+   - Format: **JSON**
 2. **Wait for the first export.** Instagram will create a folder in your Google Drive named something like `meta-2026-Aug-12-09-01-27`, containing your followers/following data. Future scheduled exports will create new folders automatically. After every completed export you will receive a notification by Meta.
 
 ## How to use the notebook
